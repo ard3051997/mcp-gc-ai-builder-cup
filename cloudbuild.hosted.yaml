@@ -1,0 +1,5 @@
+# Builds the hosted-connectors image. Deploying is a separate, manual step (docs/hosted.md).
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args: ["build", "-f", "Dockerfile.hosted", "-t", "asia-south1-docker.pkg.dev/aibuildercup-mcpgc-181248/app/mcp-gc-hosted:latest", "."]
+images: ["asia-south1-docker.pkg.dev/aibuildercup-mcpgc-181248/app/mcp-gc-hosted:latest"]

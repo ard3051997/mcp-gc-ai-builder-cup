@@ -91,6 +91,7 @@ journey-map-mcp = "journey_map_mcp:main"
 fcm-push-mcp = "fcm_push_mcp:main"
 app-store-mcp = "app_store_mcp:main"
 image-gen-mcp = "image_gen_mcp:main"
+mcp-gc-hosted = "mcp_gc_hosted:main"
 
 [project.urls]
 Homepage = "https://github.com/lusky3/play-store-mcp"
@@ -113,6 +114,7 @@ packages = [
     "src/journey_map_mcp",
     "src/fcm_push_mcp",
     "src/app_store_mcp",
+    "src/mcp_gc_hosted",
 ]
 
 [tool.hatch.build.targets.sdist]
